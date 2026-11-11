@@ -1,5 +1,5 @@
 # 💫 About Me:
-Final year B.Tech Computer Science student with a strong foundation in [Java/JavaScript] and Data Structures. <br>Passionate about software development with hands-on experience in building scalable web applications using [React].<br>Completed a significant internship at [Nimbus],<br>Worked on an Open Source project gaining exposure to [Collaborative software development]. <br>Eager to leverage my technical skills and problem-solving mindset to contribute effectively as a Software Engineer.
+Software Engineer with a B.Tech in Computer Science and hands-on professional experience as a Python Developer.<br>Completed a significant internship at [Nimbus],<br>Worked on an Open Source project gaining exposure to [Collaborative software development]. <br>Eager to leverage my technical skills and problem-solving mindset to contribute effectively as a Software Engineer.
 
 
 ## 🌐 Socials:
